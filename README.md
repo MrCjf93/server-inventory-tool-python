@@ -1,4 +1,4 @@
-[README Server.md](https://github.com/user-attachments/files/35032964/README.Server.md)
+
 # Server Inventory Tool
 
 This is a small Python program for keeping track of servers. It stores server information in JSON, checks addresses with `ping`, and exports the inventory as a CSV report. I can use it through an interactive text menu or by running commands in a terminal.
